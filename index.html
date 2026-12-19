@@ -3,600 +3,533 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Site</title>
+    <title>Mahlatse Clayton Maredi | Software Engineer</title>
+    <meta name="description" content="Portfolio of Mahlatse Clayton Maredi, a BSc Computer Science and Computational Applications graduate from Wits University and software engineer with a keen interest in AI and Machine Learning.">
+    <meta name="theme-color" content="#090C13">
+    <link rel="icon" href="logos/logo.jpg">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="circles-bg">
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-   <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-   <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-   <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-    <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-   <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-   <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-   <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-  <span></span>
-</div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg" aria-hidden="true"></div>
 
-    <header id="header">
-      <nav class="navBar">
-        <div id="bar">
-              <div id="ln" >
-            <image id="logo" src="logos/logo.jpg" alt="this is the logo of my website"></image>
-            <h1 id="title">CLAYTON</h1>
-        </div>
-            <div id="navContainer">
-                <a class="navigation" id="a1" href="#home">Home</a>
-                <a class="navigation" href="#about">About</a>
-                <a class="navigation" href="#projects">Projects</a>
-                <a class="navigation" href="#services">Services</a>
-                <a class="navigation" href="#certificates">Certificates</a>
-                <a class="navigation" href="journey.html">Journey Quiz</a>
-                <a class="navigation" href="#contacts">Contact</a>
+    <header class="site-header" id="header">
+        <nav class="nav container" aria-label="Main">
+            <a class="brand" href="#home">
+                <img class="brand-logo" src="logos/logo.jpg" alt="">
+                <span class="brand-name">Clayton</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#projects">Projects</a>
+                <a class="nav-link" href="#services">Services</a>
+                <a class="nav-link" href="#certificates">Certificates</a>
+                <a class="nav-link" href="journey.html">Journey Quiz</a>
+                <a class="nav-link" href="#contacts">Contact</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="files/Clayton_CV_latest.pdf" target="_blank" rel="noopener">Download CV</a>
             </div>
-           
-        </div></nav>
+        </nav>
     </header>
-    <main>
-        <section id="home">
-              <br>
-        <div id="intro">
-           
-            <div id="profile">
-                <image  src="images/mahlatse.jpeg" id="picture" alt="This is my picture"></image>
-            </div>
-        
-       
-            <div id="introbox">
-                <p id="phrase">Hi, I’m <span id="name">Clayton </span> , a Computer Science student and aspiring Software Engineer with a keen interest in AI and Machine Learning. I love solving complex problems, creating scalable solutions, and building applications that have a real-world impact. I am currently seeking opportunities to contribute to innovative software and AI/ML projects while continuing to grow as a developer.</p>
-              <div id="d" onclick="downloadCV()">Download CV</div>
-            </div>
-         
-   
-          <div id="contactContainer">
-              <div id="contact_links">
-                    <a href="https://wa.me/27752830167"class="socialLinks">
-                    <image class="clink" src="logos/whatsapp-color-icon.png" alt="This is a link to my social accounts"></image>
-                    </a>
-                                        <a  href="https://github.com/mahlatseclayton" class="socialLinks">
-                    <image id="git" class="clink" src="logos/github-icon.png" alt="This is a link to my social accounts"></image>
-                    </a>
-                                        <a href="https://www.linkedin.com/in/mahlatse-maredi-a74650302/" class="socialLinks">
-                    <image class="clink" src="logos/linkedin-app-icon.png" alt="This is a link to my social accounts"></image>
-                    </a>
-                                        <a href="mailto:mahlatseclayton1@gmail.com" class="socialLinks">
-                    <image class="clink" src="logos/gmail-icon.png" alt="This is a link to my social accounts" ></image>
-                    </a>
 
+    <main id="main">
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="status-pill reveal"><span class="status-dot"></span>Software QA Intern at Wits ICT</span>
+                    <p class="hero-kicker reveal" style="--d:.05s">Hi, I’m Clayton</p>
+                    <h1 class="hero-title reveal" style="--d:.1s">I build software that makes a <span class="grad">real-world impact.</span></h1>
+                    <p class="hero-text reveal" style="--d:.15s">I’m a <strong>BSc Computer Science and Computational Applications graduate</strong> from Wits University, currently working as a <strong>Software Quality Assurance Intern at Wits ICT</strong>. I’m a software engineer with a keen interest in AI and Machine Learning who loves solving complex problems, creating scalable solutions and building applications with real-world impact.</p>
+
+                    <div class="hero-actions reveal" style="--d:.2s">
+                        <a class="btn btn-primary" href="files/Clayton_CV_latest.pdf" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                            Download CV
+                        </a>
+                        <a class="btn btn-ghost" href="#projects">
+                            View my work
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                        </a>
+                    </div>
+
+                    <div class="socials reveal" style="--d:.25s">
+                        <a class="social" href="https://github.com/mahlatseclayton" target="_blank" rel="noopener" aria-label="GitHub"><img class="invert" src="logos/github-icon.png" alt=""></a>
+                        <a class="social" href="https://www.linkedin.com/in/mahlatse-maredi-a74650302/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="logos/linkedin-app-icon.png" alt=""></a>
+                        <a class="social" href="https://wa.me/27752830167" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="logos/whatsapp-color-icon.png" alt=""></a>
+                        <a class="social" href="mailto:mahlatseclayton1@gmail.com" aria-label="Email"><img src="logos/gmail-icon.png" alt=""></a>
+                    </div>
+
+                    <div class="stats reveal" style="--d:.3s">
+                        <div class="stat"><strong>8</strong><span>Projects built</span></div>
+                        <div class="stat"><strong>6</strong><span>Certificates &amp; awards</span></div>
+                        <div class="stat"><strong>2</strong><span>Years mentoring</span></div>
+                    </div>
                 </div>
-              </div>
-            
-        </div>
+
+                <div class="hero-visual reveal" style="--d:.15s">
+                    <div class="portrait">
+                        <img src="images/mahlatse.jpeg" alt="Portrait of Mahlatse Clayton Maredi">
+                    </div>
+                    <div class="float-card float-card--chip">AI · ML · Full-stack</div>
+                    <div class="float-card float-card--grad">
+                        <span class="float-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></svg>
+                        </span>
+                        <span>
+                            <strong>Wits University Graduate</strong>
+                            <small>BSc Computer Science &amp; Computational Applications · 2026</small>
+                        </span>
+                    </div>
+                </div>
+            </div>
         </section>
-      <section id="about">
-             <h1 class="subt"><span class="s">A</span>bout</h1>
-            <div class="serviceContainer">
-            <div class="vLine"></div>
-        <div class="serviceId">
-        <div id="aboutId">
-            <p class="aboutDesc">Hi ,I am <span id="fnameId"> Mahlatse Clayton <span id=lnameId >Maredi</span></span>, an aspiring software engineer .</p>
-            <p id="aboutText">I am passionate about technology, problem-solving, and innovation.
-I seek entry-level opportunities and collaborations to contribute and grow professionally.
-I am interested in software development, machine learning, and emerging technologies.
-I value teamwork, creativity, and continuous learning, and aim to connect with like-minded professionals.</p>
-     <div id="skillContainer">
-         <div id="blk" >
-          <ol id="backlist">
-            <li ><strong class="c">Degree  :  </strong> Bsc Computer Science</li>
-            <li><strong class="c">Location :  </strong> Johannesburg , South Africa</li>
-            <li><strong class="c">Age      :  </strong>20</li>
-            <li><strong class="c">Email    :  </strong> mahlatseclayton1@gmail.com</li>
-            <li><strong class="c">Phone    :  </strong> +27 75 283 0167</li>
-        </ol>
-             <div id="bContainer">
-                    <div onclick="showContact()" class="btnId">Contact Me</div>
-                    <div onclick="downloadCV()" class="btnId">Download CV</div>
+
+        <!-- ================= ABOUT ================= -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">01 · About</span>
+                    <h2 class="section-title">A little <span class="grad">about me</span></h2>
                 </div>
-      <!-- bars of skills -->
-       
-            </div>
-              <div id="holderId">
-                <p id="overId">Skills Overview</p>
-            <div class="elementId">
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">Flutter</p>
-                     <p class="pId">78%</p></div>
-                    <div class="line2">
-                    <div id="line1" class="line"></div></div>
-                     </div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">HTML</p>
-                     <p class="pId">80%</p></div>
-                  <div class="line2">
-                    <div id="line3" class="line"></div></div></div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">CSS</p>
-                     <p class="pId">69%</p></div>
-<div class="line2">
-                    <div id="line4" class="line"></div></div>
-                     </div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">Javascipt</p>
-                     <p class="pId">49%</p></div>
-                  <div class="line2">
-                    <div id="line5" class="line"></div></div></div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">Python</p>
-                     <p class="pId">75%</p></div>
-                    <div class="line2">
-                    <div id="line6" class="line"></div></div></div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">C#</p>
-                     <p class="pId">76%%</p></div>
-                    <div class="line2">
-                    <div id="line7" class="line"></div></div></div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">C++</p>
-                     <p class="pId">65%</p></div>
-                    <div class="line2">
-                    <div id="line8" class="line"></div></div></div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">SQL</p>
-                     <p class="pId">90%</p></div>
-                    <div class="line2">
-                    <div id="line9" class="line"></div></div></div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                        <p class="pId">Cloud Services</p>
-                     <p class="pId">60%</p>
+
+                <div class="about-grid">
+                    <div class="card about-card reveal">
+                        <p>I’m <strong>Mahlatse Clayton Maredi</strong>, a Computer Science and Computational Applications graduate and software engineer who is passionate about technology, problem-solving and innovation. I currently work as a <strong>Software Quality Assurance Intern at Wits ICT</strong>.</p>
+                        <p>I’m always open to collaborations and opportunities where I can contribute and keep growing, especially in software development, machine learning and emerging technologies. I value teamwork, creativity and continuous learning, and I love connecting with like-minded professionals.</p>
+
+                        <dl class="facts">
+                            <div class="fact"><dt>Degree</dt><dd>BSc Computer Science &amp; Computational Applications</dd></div>
+                            <div class="fact"><dt>University</dt><dd>Wits University · Class of 2026</dd></div>
+                            <div class="fact"><dt>Location</dt><dd>Johannesburg, South Africa</dd></div>
+                            <div class="fact"><dt>Age</dt><dd>20</dd></div>
+                            <div class="fact"><dt>Email</dt><dd><a href="mailto:mahlatseclayton1@gmail.com">mahlatseclayton1@gmail.com</a></dd></div>
+                            <div class="fact"><dt>Phone</dt><dd><a href="tel:+27752830167">+27 75 283 0167</a></dd></div>
+                        </dl>
+
+                        <div class="about-actions">
+                            <a class="btn btn-ghost btn-sm" href="#contacts">Contact me</a>
+                            <a class="btn btn-ghost btn-sm" href="files/Clayton_CV_latest.pdf" target="_blank" rel="noopener">Download CV</a>
+                        </div>
                     </div>
-                    <div class="line2">
-                    <div id="line10" class="line"></div></div>
+
+                    <div class="card skills-card reveal" style="--d:.1s">
+                        <h3 class="card-title">Skills overview</h3>
+                        <div class="skills-grid">
+                            <div class="skill"><div class="skill-head"><span>SQL</span><span>90%</span></div><div class="bar"><span style="--w:90%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>HTML</span><span>80%</span></div><div class="bar"><span style="--w:80%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>Flutter</span><span>78%</span></div><div class="bar"><span style="--w:78%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>C#</span><span>76%</span></div><div class="bar"><span style="--w:76%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>Python</span><span>75%</span></div><div class="bar"><span style="--w:75%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>Java</span><span>69%</span></div><div class="bar"><span style="--w:69%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>CSS</span><span>69%</span></div><div class="bar"><span style="--w:69%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>C++</span><span>65%</span></div><div class="bar"><span style="--w:65%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>Cloud Services</span><span>60%</span></div><div class="bar"><span style="--w:60%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>JavaScript</span><span>49%</span></div><div class="bar"><span style="--w:49%"></span></div></div>
+                            <div class="skill"><div class="skill-head"><span>PHP</span><span>46%</span></div><div class="bar"><span style="--w:46%"></span></div></div>
+                        </div>
+
+                        <h3 class="card-title skills-subtitle">Tools &amp; frameworks</h3>
+                        <ul class="tags tool-tags">
+                            <li class="tag">Dart</li><li class="tag">Flutter · Riverpod</li><li class="tag">Node.js</li><li class="tag">Express.js</li>
+                            <li class="tag">Firebase</li><li class="tag">Azure</li><li class="tag">Android Studio</li><li class="tag">Gemini API</li>
+                            <li class="tag">Google ML Kit</li><li class="tag">Git</li><li class="tag">GitHub Actions</li><li class="tag">REST APIs</li><li class="tag">Agile</li>
+                        </ul>
                     </div>
-                    
                 </div>
-                 <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">JAVA</p>
-                     <p class="pId">69%</p></div>
-<div class="line2">
-                    <div id="line4" class="line"></div></div>
-                     </div>
-                </div>
-                <div class="percentageId">
-                    <div class="combo">
-                    <div class="pId1">
-                    <p class="pId">PHP</p>
-                     <p class="pId">46%</p></div>
-                     <div class="line2">
-                    <div id="line11" class="line"></div></div></div>
-                </div>
-            </div>
-         </div>
-     </div>
-</div>
-        <div id="info">
-        <div id="education" class="edu">
-            <h1 id="t">Education</h1>
-            <br>
-            <!-- education site -->
-             <div class="eduObject">
-                <image class="eduProfile" src="logos/student-icon.png"></image>
-                <p class="nd">National Senior Certificate (Matric)</p>
-               
-             <ul class="desc">
-    <li>Completed Matric in 2023.</li>
-    <li>Focused on Mathematics and Physical Sciences.</li>
-    <li>Achieved an overall average of 81%.</li>
-    <li>Developed strong analytical, problem-solving, and scientific reasoning skills.</li>
-</ul>
-             </div>
-              <div class="eduObject">
-                
-                <p class="nd">Wits University – BSc Computer Science</p>
-                <p class="period">2024 - Present</p>
-                <ul class="desc">
-<li>
-  <strong>Core Coursework & Skills</strong><br>
-  Programming (Java, Python), Data Structures & Algorithms, 
-  Object-Oriented Programming, App Development (Android), 
-  Databases & SQL, Software Engineering principles, 
-  Web Development (HTML, CSS, JavaScript), 
-  Git & GitHub, debugging and testing.
-</li>
-<li>
-  <strong>Current & Upcoming Focus</strong><br>
-  Advanced Algorithms, Machine Learning, Artificial Intelligence, 
-  Advanced Software Development, systems design, 
-  collaborative and real-world project development.
-</li>
 
+                <div class="resume-grid">
+                    <div class="card resume-card reveal">
+                        <h3 class="card-title">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+                            Education
+                        </h3>
+                        <div class="timeline">
+                            <div class="tl-item">
+                                <span class="tl-period">2024 – 2026</span>
+                                <h4 class="tl-title">BSc Computer Science &amp; Computational Applications <span class="badge">Graduated</span></h4>
+                                <p class="tl-org">University of the Witwatersrand (Wits), Johannesburg</p>
+                                <ul class="tl-list">
+                                    <li><strong>Core coursework:</strong> Programming (Java, Python), Data Structures &amp; Algorithms, Object-Oriented Programming, Android App Development, Databases &amp; SQL, Software Engineering, Web Development (HTML, CSS, JavaScript), Git &amp; GitHub, debugging and testing.</li>
+                                    <li><strong>Advanced focus:</strong> Advanced Algorithms, Machine Learning, Artificial Intelligence, Advanced Software Development, systems design and collaborative, real-world project development.</li>
+                                </ul>
+                            </div>
+                            <div class="tl-item">
+                                <span class="tl-period">2023</span>
+                                <h4 class="tl-title">National Senior Certificate (Matric)</h4>
+                                <p class="tl-org">Mokebe Senior Secondary School</p>
+                                <ul class="tl-list">
+                                    <li>Focused on Mathematics and Physical Sciences, with an overall average of 81%.</li>
+                                    <li>Developed strong analytical, problem-solving and scientific reasoning skills.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
 
-                </ul>
-                
-             </div>
-        </div>
-        <!-- Experience section -->
-         <div id="Experience" class="edu">
-            <h1 id="t1">Experience</h1>
-            <br>
-            <!-- education site -->
-             <div class="eduObject">
-                <image class="eduProfile" src="logos/user-network-icon.png"></image>
-                <p class="nd">Wits University FYE Mentor</p>
-                <p class="period">2025-Present</p>
-              <ul class="expdesc">
-    <li>Mentored first-year Computer Science students by providing academic guidance, motivation, and support in adjusting to university life.</li>
-    <li>Supported mentees through one-on-one guidance to improve problem-solving skills, time management, and effective communication.</li>
-</ul>
+                    <div class="card resume-card reveal" style="--d:.1s">
+                        <h3 class="card-title">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>
+                            Experience
+                        </h3>
+                        <div class="timeline">
+                            <div class="tl-item">
+                                <span class="tl-period">Present</span>
+                                <h4 class="tl-title">Software Quality Assurance Intern <span class="badge">Current</span></h4>
+                                <p class="tl-org">Wits ICT · University of the Witwatersrand</p>
+                                <ul class="tl-list">
+                                    <li>Software quality assurance and testing for systems that support the University of the Witwatersrand.</li>
+                                </ul>
+                            </div>
+                            <div class="tl-item">
+                                <span class="tl-period">2025 – 2026</span>
+                                <h4 class="tl-title">First-Year Experience (FYE) Mentor</h4>
+                                <p class="tl-org">Wits University · Student Transitions &amp; Persistence Unit</p>
+                                <ul class="tl-list">
+                                    <li>Mentored first-year Computer Science students with academic guidance, motivation and support in adjusting to university life.</li>
+                                    <li>Ran one-on-one sessions to help mentees improve problem-solving, time management and communication.</li>
+                                    <li>Recognised by the STPU with mentorship certificates in 2025 and 2026.</li>
+                                </ul>
+                            </div>
+                            <div class="tl-item">
+                                <span class="tl-period">Jan 2025</span>
+                                <h4 class="tl-title">Student Volunteer</h4>
+                                <p class="tl-org">AMLD Africa conference · 26–29 January 2025</p>
+                                <ul class="tl-list">
+                                    <li>Handled visitor registration and check-ins, keeping entry smooth and organised.</li>
+                                    <li>Guided and supported attendees, answering questions and helping them navigate the event.</li>
+                                    <li>Helped maintain a professional and welcoming environment throughout the event.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-             </div>
-                    <div class="eduObject">
-                <p class="nd">AMLD Africa Student Volunteer</p>
-                <p class="period">26/01/2025 - 29/01/2025</p>
-                <ul class="expdesc">
-                    <li>Assisted with visitor registration and check-ins,<br> ensuring smooth and organized entry.</li>
+        <!-- ================= PROJECTS ================= -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">02 · Projects</span>
+                    <h2 class="section-title">Things I’ve <span class="grad">built</span></h2>
+                    <p class="section-lead">From AI study tools to clinic management platforms: a selection of apps I’ve designed, built and shipped.</p>
+                </div>
 
-<li>Provided guidance and support to attendees, <br>answering questions and helping them navigate the event.</li>
+                <div class="projects-grid">
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/smartclinic.png" alt="" loading="lazy">
+                            <div><h3>SmartClinic</h3><span class="project-kind">Healthcare platform</span></div>
+                        </div>
+                        <p>A full-stack clinic management platform with an AI-powered wait-time prediction service. It streamlines healthcare access with live queue monitoring, intelligent clinic discovery and specialised medical triage dashboards.</p>
+                        <ul class="tags"><li class="tag">Node.js</li><li class="tag">Python</li><li class="tag">Machine Learning</li><li class="tag">Azure</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary btn-sm" href="https://smartclinic-hyb0fwfuf9d5crat.uaenorth-01.azurewebsites.net" target="_blank" rel="noopener">Live app</a>
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/mahlatseclayton/smartClinic" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
 
-<li>Helped maintain a professional and <br>welcoming environment throughout the event.</li>
-                </ul>
-             </div>
-           
-        </div>
-        <!-- Skills section -->
-         </div>
-         </div>
-       </div>
-      </section>
-      <section id="projects">
-           <h1 class="subt"><span class="s">P</span>rojects</h1>
-          <div class="serviceContainer">
-            <div class="vLine"></div>
-        <div class="serviceId">
-        <div id="projects">
-            <div class="serviceBox">
-                <h1 class="serviceTitle">SmartClinic</h1>
-                <div class="logoBox">
-                    <img src="images/smartclinic.png" class="sLogo" alt="SmartClinic logo">
-                </div>
-                <p class="sp">SmartClinic is a premium full-stack clinic management platform featuring an AI-powered wait-time prediction service. Built with Node.js and Python ML, it streamlines healthcare access by providing live queue monitoring, intelligent clinic discovery, and specialized medical triage dashboards.</p>
-                <div class="projectNav">
-                    <a class="lp" target="_blank" href="https://smartclinic-hyb0fwfuf9d5crat.uaenorth-01.azurewebsites.net">
-                        <button class="liveBtn1">Live App</button>
-                    </a>
-                    <a class="lp" target="_blank" href="https://github.com/mahlatseclayton/smartClinic">
-                        <button class="liveBtn1">View Source Code</button>
-                    </a>
-                </div>
-            </div>
-            <div class="serviceBox">
-                <h1 class="serviceTitle">MzansiEd</h1>
-                <div class="logoBox">
-                    <img src="images/mzansied.png" class="sLogo" alt="MzansiEd logo">
-                </div>
-                <p class="sp">MzansiEd is an AI-powered study companion designed for the South African CAPS curriculum. It leverages Gemini AI and custom Computer Vision to provide students with instant concept explanations, 'Scan & Solve' problem guidance, and a comprehensive database of past papers.</p>
-                <div class="projectNav">
-                    <a class="lp" target="_blank" href="https://mzansied.co.za">
-                        <button class="liveBtn1">Live App</button>
-                    </a>
-                    <a class="lp" target="_blank" href="https://github.com/mahlatseclayton/TutorAI">
-                        <button class="liveBtn1">View Source Code</button>
-                    </a>
-                </div>
-            </div>
-            <div class="serviceBox">
-                <h1 class="serviceTitle">Mentor Mentee Connect</h1>
-                    <div class="logoBox">
-                <image src="images/mmc.jpeg" class="sLogo" alt="this is the logo of the project"></image></div>
-                <p class="sp">MentorMenteeConnect is a smart platform that bridges the gap between mentors and mentees through seamless, AI-powered matching. It makes guidance accessible, meaningful, and impactful—anytime, anywhere.</p>
-                <div class="projectNav">
-                    <button onclick="getUrl()  " class="liveBtn1">Live App</button></a>
-                    <a class="lp" href="https://github.com/mahlatseclayton/MentorMate" _blank>
-                     <button class="liveBtn1">View Source Code</button></a>
-                </div>
-               
-</div>
-       <div class="serviceBox">
-                <h1 class="serviceTitle">MoodleTrack</h1>
-                    <div class="logoBox">
-                <image src="images/moodletrack.png"class="sLogo" alt="this is the logo of the project"></image></div>
-                <p class="sp">MoodleTrack is a cross-platform mobile app that helps Wits University students stay on top of Moodle notifications, deadlines, and events in one place. It also supports personal event tracking with smart reminders, so nothing important slips through the cracks.</p>
-                <div class="projectNav">
-                    
-                     <a class="lp" href="https://github.com/mahlatseclayton/MoodleTrack" _blank>
-                     <button class="liveBtn1">View Source Code</button></a>
-                </div>
-               
-</div>
-       <div class="serviceBox">
-                <h1 class="serviceTitle">MouseMate</h1>
-                    <div class="logoBox">
-                <image src="images/mouseMate.jpg" class="sLogo" alt="this is the logo of the project"></image></div>
-                <p class="sp">MouseMate turns your phone into a wireless mouse and keyboard for your computer over Wi-Fi. It uses a Flutter mobile app for controls and a Python server with pyautogui to remotely move the mouse, click, scroll, and type—just like a real input device.</p>
-                <div class="projectNav">
-                    
-<a class="lp" href="https://github.com/mahlatseclayton/Wifi_Mouse">
-                     <button class="liveBtn1" _blank>View Source Code</button></a>
-                </div>
-               
-</div>
-       <div class="serviceBox">
-                <h1 class="serviceTitle">HustleHub</h1>
-                    <div class="logoBox">
-                <image src="logos/user-network-icon.png" class="sLogo" alt="this is the logo of the project"></image></div>
-                <p class="sp">HustleHub is a platform that connects clients with skilled workers for both short-term and long-term opportunities. Built during the Adapt IT Hackathon 2025, it empowers communities by making it easier to discover talent, create jobs, and turn skills into income.</p>
-                <div class="projectNav">
-                   
-                    <a class="lp" _blank href="https://github.com/Adapt-IT-hackathon/Adapt_It-HustleHub">
-                     <button class="liveBtn1">View Source Code</button></a></div>
-               
-</div>
-       <div class="serviceBox">
-                <h1 class="serviceTitle">ScholarSync</h1>
-                    <div class="logoBox">
-                <image src="images/botFace.png" class="sLogo" alt="this is the logo of the project"></image></div>
-                <p class="sp">Scholar Sync is a comprehensive bursary and funding management system that streamlines student financial aid applications and funding administration. Built with C# and SQL Server, it enables efficient application tracking, donor management, and data-driven oversight for academic institutions.</p>
-                <div class="projectNav">
-                    
-                     <a  _blank class="lp" href="https://github.com/TheurgicThaps/ScholarSync">
-                     <button class="liveBtn1">View Source Code</button></a>
-                </div>
-               
-</div>
-       <div class="serviceBox">
-                <h1 class="serviceTitle">Woofer-ChatOnVibes</h1>
-                    <div class="logoBox">
-                <image src="images/chatOnvibes.png" class="sLogo" alt="this is the logo of the project"></image></div>
-                <p class="sp">ChatOnVibes is a real-time social networking app that lets users connect through chat, friend requests, and status updates in a vibrant mobile experience. Built with a native Android frontend and a PHP/MySQL backend, it brings seamless communication and social interaction to life.</p>
-                <div class="projectNav">
-                    <a  _blank class="lp" href="https://github.com/mahlatseclayton/WOOFERS" >  <button class="liveBtn1">View Source Code</button></a>
-                </div>
-                </div>
-               
-</div>
-</div>
-            </div>
-      </section>
-      <section id="services">
-          <h1 class="subt"><span class="s">S</span>ervices</h1>
-        <div class="serviceContainer">
-            <div class="vLine"></div>
-        <div class="serviceId">
-           
-               <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">UI/UX Design</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/ui.png"></image>
-                </div>
-                <h3 class="subtitle">Intuitive & Engaging Designs</h3>
-                <p class="sp">Crafting user-friendly interfaces and seamless experiences that make your digital products not only look stunning but also feel natural to use. From wireframes to prototypes, we ensure your users stay engaged.</p>
-            </div>
-               <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">App Development</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/mobile.png"></image>
-                </div>
-                <h3 class="subtitle">Robust Mobile Applications</h3>
-                <p class="sp">Building high-performance mobile apps for iOS and Android with clean code, smooth functionality, and a focus on user experience. We bring your ideas to life on every screen.</p>
-            </div>
-               <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Web Development</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/web.png"></image>
-                </div>
-                <h3 class="subtitle">Modern & Scalable Websites</h3>
-                <p class="sp">Developing responsive and secure websites tailored to your business needs. From dynamic web apps to e-commerce platforms, we create web solutions that drive results.</p>
-            </div>
-               <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Front-End Development</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/frontend.png"></image>
-                </div>
-                <h3 class="subtitle">Interactive & Responsive Interfaces</h3>
-                <p class="sp">Transforming designs into functional and interactive web experiences using the latest front-end technologies. Your website will be fast, intuitive, and visually engaging.</p>
-            </div>
-               <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Analysis</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/analysis.png"></image>
-                </div>
-                <h3 class="subtitle">Data-Driven Insights</h3>
-                <p class="sp">Analyzing your business processes, user behavior, and market trends to help make informed decisions. We turn complex data into actionable strategies for growth.</p>
-            </div>
-                           <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Business Consulting</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/mentor.png"></image>
-                </div>
-                <h3 class="subtitle">Strategic Growth Solutions</h3>
-                <p class="sp">Providing expert guidance to optimize operations, streamline processes, and achieve business objectives. We help your organization grow efficiently and sustainably.</p>
-            </div>
-                                       <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Project Management</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/guide.png"></image>
-                </div>
-                <h3 class="subtitle">Efficient & Organized Execution</h3>
-                <p class="sp">Ensuring your projects are delivered on time, within budget, and to the highest standard. We manage resources, risks, and teams so your vision becomes reality.</p>
-            </div>
-                                       <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Marketing</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/market.png"></image>
-                </div>
-                <h3 class="subtitle">Creative & Impactful Campaigns</h3>
-                <p class="sp">Designing marketing strategies that connect with your audience, boost engagement, and increase visibility. From digital campaigns to branding, we help your message shine.</p>
-            </div>
-                                       <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Mentorship & Coaching</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/guide.png"></image>
-                </div>
-                <h3 class="subtitle">Guidance for Growth</h3>
-                <p class="sp">Offering mentorship and coaching to help individuals and teams develop skills, build confidence, and achieve personal and professional goals.</p>
-            </div>
-                                      <div class="serviceBox">
-                <h1 id="ut" class="serviceTitle">Backend Development</h1>
-                <div class="logoBox">
-                    <image class="sLogo" src="icons/backend.png"></image>
-                </div>
-                <h3 class="subtitle">Powerful & Scalable Backend Systems</h3>
-                <p class="sp">Designing and implementing the server-side logic, databases, and APIs that power your applications. We ensure your systems are secure, efficient, and ready to handle growth.</p>
-            </div>
-        </div>
-        </div>
-      </section>
+                    <article class="card project reveal" style="--d:.05s">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/mzansied.png" alt="" loading="lazy">
+                            <div><h3>MzansiEd</h3><span class="project-kind">AI study companion</span></div>
+                        </div>
+                        <p>An AI-powered study companion for the South African CAPS curriculum. It uses Gemini AI and custom computer vision to give students instant concept explanations, “Scan &amp; Solve” problem guidance and a full database of past papers.</p>
+                        <ul class="tags"><li class="tag">Gemini AI</li><li class="tag">Computer Vision</li><li class="tag">EdTech</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary btn-sm" href="https://mzansied.co.za" target="_blank" rel="noopener">Live app</a>
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/mahlatseclayton/TutorAI" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
 
-      <section id="certificates">
-          <h1 class="subt"><span class="s">C</span>ertificates</h1>
-          <p style="text-align: center; margin-bottom: 50px; color: var(--text-muted); font-size: 16px;">
-              A collection of my recent certifications, leadership roles, and technical achievements.
-          </p>
-          <div class="certGrid">
-              <div class="serviceBox certBox">
-                  <img src="certificates/fba.png" alt="FBA Top Learner" class="certImg" onerror="this.src='logos/student-icon.png'">
-                  <h1 class="serviceTitle">FBA Top Learner Excellence Award</h1>
-                  <p class="sp">Awarded the title of Top Learner within the FBA Society—an esteemed recognition of outstanding academic performance, rigorous scientific inquiry, and sustained dedication to excellence in STEM disciplines.</p>
-              </div>
-              
-              <div class="serviceBox certBox">
-                  <img src="certificates/mentor.png" alt="Wits STPU Mentorship" class="certImg" onerror="this.src='logos/student-icon.png'">
-                  <h1 class="serviceTitle">Wits STPU Academic Mentorship</h1>
-                  <p class="sp">Served as a dedicated academic mentor in 2025. Successfully facilitated the transition and integration of first-year students into the university environment, providing critical mentorship and strategic guidance to foster academic success.</p>
-              </div>
+                    <article class="card project reveal" style="--d:.1s">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/mmc.jpeg" alt="" loading="lazy">
+                            <div><h3>Mentor Mentee Connect</h3><span class="project-kind">Mentorship platform</span></div>
+                        </div>
+                        <p>A smart platform that bridges the gap between mentors and mentees through seamless, AI-powered matching, making guidance accessible, meaningful and impactful, anytime and anywhere.</p>
+                        <ul class="tags"><li class="tag">AI matching</li><li class="tag">Web app</li><li class="tag">Firebase</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-primary btn-sm" href="https://mentormenteeconnect2.web.app/" target="_blank" rel="noopener">Live app</a>
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/mahlatseclayton/MentorMate" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
 
-              <div class="serviceBox certBox">
-                  <img src="certificates/matlab.jpg" alt="MATLAB Certification" class="certImg" onerror="this.src='logos/student-icon.png'">
-                  <h1 class="serviceTitle">MATLAB Programming Professional</h1>
-                  <p class="sp">Achieved comprehensive certification in MATLAB programming. Demonstrated proficiency in computational mathematics, algorithm development, advanced data visualization, and engineering problem-solving.</p>
-              </div>
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/moodletrack.png" alt="" loading="lazy">
+                            <div><h3>MoodleTrack</h3><span class="project-kind">Mobile app</span></div>
+                        </div>
+                        <p>A cross-platform mobile app that helps Wits students stay on top of Moodle notifications, deadlines and events in one place, with personal event tracking and smart reminders so nothing slips through the cracks.</p>
+                        <ul class="tags"><li class="tag">Cross-platform</li><li class="tag">Mobile</li><li class="tag">Notifications</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/mahlatseclayton/MoodleTrack" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
 
-              <div class="serviceBox certBox">
-                  <img src="certificates/amld_volunteer.jpg" alt="AMLD Africa Volunteer" class="certImg" onerror="this.src='logos/student-icon.png'">
-                  <h1 class="serviceTitle">AMLD Africa Event Coordinator</h1>
-                  <p class="sp">Key contributor to the organization and execution of the globally recognized AMLD Africa conference. Coordinated event logistics, managed attendee interactions, and ensured the seamless delivery of high-impact AI/ML sessions.</p>
-              </div>
+                    <article class="card project reveal" style="--d:.05s">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/mouseMate.jpg" alt="" loading="lazy">
+                            <div><h3>MouseMate</h3><span class="project-kind">Remote input tool</span></div>
+                        </div>
+                        <p>Turns your phone into a wireless mouse and keyboard over Wi-Fi. A Flutter app provides the controls while a Python server uses pyautogui to move the cursor, click, scroll and type, just like a real input device.</p>
+                        <ul class="tags"><li class="tag">Flutter</li><li class="tag">Python</li><li class="tag">pyautogui</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/mahlatseclayton/Wifi_Mouse" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
 
-              <div class="serviceBox certBox">
-                  <img src="certificates/amld_atendee.jpg" alt="AMLD Africa Attendee" class="certImg" onerror="this.src='logos/student-icon.png'">
-                  <h1 class="serviceTitle">AMLD Africa Technical Participant</h1>
-                  <p class="sp">Active participant at the prestigious AMLD Africa conference. Engaged deeply with cutting-edge advancements in Artificial Intelligence and Machine Learning, absorbing transformative technological frameworks from industry leaders.</p>
-              </div>
-          </div>
-      </section>
+                    <article class="card project reveal" style="--d:.1s">
+                        <div class="project-top">
+                            <img class="project-logo tint" src="logos/user-network-icon.png" alt="" loading="lazy">
+                            <div><h3>HustleHub</h3><span class="project-kind">Adapt IT Hackathon 2025</span></div>
+                        </div>
+                        <p>Connects clients with skilled workers for short- and long-term opportunities. Built during the Adapt IT Hackathon 2025, it empowers communities by making it easier to discover talent, create jobs and turn skills into income.</p>
+                        <ul class="tags"><li class="tag">Hackathon</li><li class="tag">Marketplace</li><li class="tag">Team project</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/Adapt-IT-hackathon/Adapt_It-HustleHub" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
 
-      <section id="contacts">
-                            <div class="cContainer">
-                       <h2 id="ct">Reach Out, Let’s Talk Tech</h2>
-                  <form action="https://formsubmit.co/mahlatseclayton1@gmail.com" method="POST" id="contactForm">
-                      <!-- Direct subject line for recruiters as requested -->
-                      <input type="hidden" name="_subject" value="-Recruiter cachy line">
-                      <input type="hidden" name="_captcha" value="false">
-                      <!-- Removing FormSubmit branding and redirecting to default Thank You page nicely -->
-                      <input type="hidden" name="_template" value="table">
-                      
-                      <div class="inputGroup">
-                          <input type="text" name="name" required placeholder="Your Name or Company">
-                      </div>
-                      <div class="inputGroup">
-                          <input type="email" name="email" required placeholder="Your Email Address">
-                      </div>
-                      <div class="inputGroup">
-                          <textarea name="message" required placeholder="Hello! I have a great opportunity to discuss..."></textarea>
-                      </div>
-                      <button type="submit" class="submitBtn">Send Message</button>
-                  </form>
-                               </div>
-            <footer>
-    <div id="footerC">
-            <small id="ftitle">&copy; 2026 Mahlatse Maredi all copyrights reserved.</small>
-    </div>
-            </footer>
-      </section>
+                    <article class="card project reveal">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/botFace.png" alt="" loading="lazy">
+                            <div><h3>ScholarSync</h3><span class="project-kind">Bursary management system</span></div>
+                        </div>
+                        <p>A bursary and funding management system that streamlines student financial-aid applications and funding administration, with application tracking, donor management and data-driven oversight for academic institutions.</p>
+                        <ul class="tags"><li class="tag">C#</li><li class="tag">SQL Server</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/TheurgicThaps/ScholarSync" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
+
+                    <article class="card project reveal" style="--d:.05s">
+                        <div class="project-top">
+                            <img class="project-logo" src="images/chatOnvibes.png" alt="" loading="lazy">
+                            <div><h3>Woofer · ChatOnVibes</h3><span class="project-kind">Social networking app</span></div>
+                        </div>
+                        <p>A real-time social networking app where users connect through chat, friend requests and status updates. A native Android frontend and a PHP/MySQL backend bring seamless communication to life.</p>
+                        <ul class="tags"><li class="tag">Android</li><li class="tag">PHP</li><li class="tag">MySQL</li></ul>
+                        <div class="project-links">
+                            <a class="btn btn-ghost btn-sm" href="https://github.com/mahlatseclayton/WOOFERS" target="_blank" rel="noopener">Source code</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SERVICES ================= -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">03 · Services</span>
+                    <h2 class="section-title">How I can <span class="grad">help</span></h2>
+                    <p class="section-lead">From the first wireframe to a deployed product, and the people and planning around it.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="card service reveal">
+                        <div class="service-icon"><img class="tint" src="icons/ui.png" alt=""></div>
+                        <h3>UI/UX Design</h3>
+                        <p class="service-sub">Intuitive &amp; engaging designs</p>
+                        <p>User-friendly interfaces and seamless experiences that look great and feel natural to use, from wireframes to prototypes.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.05s">
+                        <div class="service-icon"><img class="tint" src="icons/mobile.png" alt=""></div>
+                        <h3>App Development</h3>
+                        <p class="service-sub">Robust mobile applications</p>
+                        <p>High-performance apps for iOS and Android with clean code, smooth functionality and a focus on user experience.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.1s">
+                        <div class="service-icon"><img class="tint" src="icons/web.png" alt=""></div>
+                        <h3>Web Development</h3>
+                        <p class="service-sub">Modern &amp; scalable websites</p>
+                        <p>Responsive, secure websites and dynamic web apps tailored to your needs and built to drive results.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.15s">
+                        <div class="service-icon"><img class="tint" src="icons/frontend.png" alt=""></div>
+                        <h3>Front-End Development</h3>
+                        <p class="service-sub">Interactive &amp; responsive interfaces</p>
+                        <p>Turning designs into fast, intuitive and visually engaging web experiences with modern front-end technologies.</p>
+                    </article>
+                    <article class="card service reveal">
+                        <div class="service-icon"><img class="tint" src="icons/backend.png" alt=""></div>
+                        <h3>Backend Development</h3>
+                        <p class="service-sub">Powerful &amp; scalable systems</p>
+                        <p>Server-side logic, databases and APIs that are secure, efficient and ready to handle growth.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.05s">
+                        <div class="service-icon"><img class="tint" src="icons/analysis.png" alt=""></div>
+                        <h3>Analysis</h3>
+                        <p class="service-sub">Data-driven insights</p>
+                        <p>Analysing processes, user behaviour and trends to turn complex data into actionable strategies for growth.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.1s">
+                        <div class="service-icon"><img class="tint" src="icons/guide.png" alt=""></div>
+                        <h3>Project Management</h3>
+                        <p class="service-sub">Efficient &amp; organised execution</p>
+                        <p>Delivering projects on time, within budget and to a high standard by managing resources, risks and teams.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.15s">
+                        <div class="service-icon"><img class="tint" src="icons/mentor.png" alt=""></div>
+                        <h3>Business Consulting</h3>
+                        <p class="service-sub">Strategic growth solutions</p>
+                        <p>Guidance to optimise operations, streamline processes and help your organisation grow efficiently and sustainably.</p>
+                    </article>
+                    <article class="card service reveal">
+                        <div class="service-icon"><img class="tint" src="icons/market.png" alt=""></div>
+                        <h3>Marketing</h3>
+                        <p class="service-sub">Creative &amp; impactful campaigns</p>
+                        <p>Strategies that connect with your audience, boost engagement and increase visibility, from digital campaigns to branding.</p>
+                    </article>
+                    <article class="card service reveal" style="--d:.05s">
+                        <div class="service-icon"><img class="tint" src="icons/guide.png" alt=""></div>
+                        <h3>Mentorship &amp; Coaching</h3>
+                        <p class="service-sub">Guidance for growth</p>
+                        <p>Helping individuals and teams develop skills, build confidence and achieve their personal and professional goals.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CERTIFICATES ================= -->
+        <section class="section" id="certificates">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">04 · Certificates</span>
+                    <h2 class="section-title">Certificates &amp; <span class="grad">recognition</span></h2>
+                    <p class="section-lead">Certifications, leadership roles and technical achievements. Click a certificate to view it in full.</p>
+                </div>
+
+                <div class="cert-grid">
+                    <article class="card cert reveal">
+                        <button class="cert-media" type="button" data-lightbox="certificates/fye_mentor_2026.png" data-caption="FYE Mentor · Certificate of Appreciation (2026)">
+                            <span class="cert-new">New</span>
+                            <img src="certificates/fye_mentor_2026.png" alt="2026 FYE Mentor Certificate of Appreciation from the Wits Student Transitions and Persistence Unit" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">Wits STPU · October 2026</span>
+                            <h3>FYE Mentor · Certificate of Appreciation</h3>
+                            <p>Awarded by the Wits Student Transitions and Persistence Unit in recognition of dedication, commitment and invaluable contribution as a mentor, supporting and guiding students throughout their first-year journey.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal" style="--d:.05s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/mentor.png" data-caption="Wits STPU Academic Mentorship (2025)">
+                            <img src="certificates/mentor.png" alt="Wits STPU Academic Mentorship certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">Wits STPU · 2025</span>
+                            <h3>Wits STPU Academic Mentorship</h3>
+                            <p>Served as a dedicated academic mentor in 2025, helping first-year students transition into university life with mentorship and strategic guidance to foster academic success.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal" style="--d:.1s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/fba.png" data-caption="FBA Top Learner Excellence Award (2025)">
+                            <img src="certificates/fba.png" alt="FBA Top Learner Excellence Award certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">Faculty of Best Advisory · May 2025</span>
+                            <h3>FBA Top Learner Excellence Award</h3>
+                            <p>Honoured by the Faculty of Best Advisory (FBA) as the Best Student in the Faculty of Science, in recognition of exceptional academic performance and unwavering dedication.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal">
+                        <button class="cert-media" type="button" data-lightbox="certificates/matlab.jpg" data-caption="MathWorks MATLAB Onramp · Course Completion">
+                            <img src="certificates/matlab.jpg" alt="MATLAB certification" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">MathWorks · MATLAB Onramp</span>
+                            <h3>MATLAB Programming Professional</h3>
+                            <p>Certified in MATLAB programming, with proficiency in computational mathematics, algorithm development, data visualisation and engineering problem-solving.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal" style="--d:.05s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/amld_volunteer.jpg" data-caption="AMLD Africa · Student Volunteer Certificate">
+                            <img src="certificates/amld_volunteer.jpg" alt="AMLD Africa volunteer certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">AMLD Africa · 4th edition</span>
+                            <h3>AMLD Africa Event Coordinator</h3>
+                            <p>Helped organise and run the AMLD Africa conference: coordinating event logistics, managing attendee interactions and supporting the smooth delivery of AI/ML sessions.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal" style="--d:.1s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/amld_atendee.jpg" data-caption="AMLD Africa · Certificate of Attendance">
+                            <img src="certificates/amld_atendee.jpg" alt="AMLD Africa participant certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">AMLD Africa · 4th edition</span>
+                            <h3>AMLD Africa Technical Participant</h3>
+                            <p>Took part in the AMLD Africa conference, engaging with the latest advances in Artificial Intelligence and Machine Learning presented by industry and research leaders.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="section" id="contacts">
+            <div class="container contact-grid">
+                <div class="reveal">
+                    <div class="section-head">
+                        <span class="eyebrow">05 · Contact</span>
+                        <h2 class="section-title">Reach out, let’s <span class="grad">talk tech</span></h2>
+                        <p class="section-lead">Have an opportunity or a project, or just want to connect? My inbox is always open.</p>
+                    </div>
+                    <ul class="contact-list">
+                        <li><a class="contact-item" href="mailto:mahlatseclayton1@gmail.com"><span class="ci-icon"><img src="logos/gmail-icon.png" alt=""></span><div><small>Email</small><span>mahlatseclayton1@gmail.com</span></div></a></li>
+                        <li><a class="contact-item" href="https://wa.me/27752830167" target="_blank" rel="noopener"><span class="ci-icon"><img src="logos/whatsapp-color-icon.png" alt=""></span><div><small>WhatsApp</small><span>+27 75 283 0167</span></div></a></li>
+                        <li><a class="contact-item" href="https://www.linkedin.com/in/mahlatse-maredi-a74650302/" target="_blank" rel="noopener"><span class="ci-icon"><img src="logos/linkedin-app-icon.png" alt=""></span><div><small>LinkedIn</small><span>Mahlatse Maredi</span></div></a></li>
+                        <li><a class="contact-item" href="https://github.com/mahlatseclayton" target="_blank" rel="noopener"><span class="ci-icon"><img style="filter:invert(1)" src="logos/github-icon.png" alt=""></span><div><small>GitHub</small><span>mahlatseclayton</span></div></a></li>
+                    </ul>
+                </div>
+
+                <form action="https://formsubmit.co/mahlatseclayton1@gmail.com" method="POST" id="contactForm" class="card contact-form reveal" style="--d:.1s">
+                    <input type="hidden" name="_subject" value="-Recruiter cachy line">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+
+                    <div class="field">
+                        <label for="cf-name">Name or company</label>
+                        <input id="cf-name" type="text" name="name" required placeholder="Jane Doe · Acme Inc." autocomplete="name">
+                    </div>
+                    <div class="field">
+                        <label for="cf-email">Email address</label>
+                        <input id="cf-email" type="email" name="email" required placeholder="you@company.com" autocomplete="email">
+                    </div>
+                    <div class="field">
+                        <label for="cf-message">Message</label>
+                        <textarea id="cf-message" name="message" required placeholder="Hello! I have a great opportunity to discuss..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submitBtn">Send message</button>
+                </form>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <small>&copy; <span id="year">2026</span> Mahlatse Maredi. All rights reserved.</small>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Certificate preview">
+        <img src="" alt="">
+        <div class="lightbox-bar">
+            <span class="lightbox-caption"></span>
+            <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+        </div>
+    </dialog>
+
     <script src="index.js"></script>
 </body>
 </html>

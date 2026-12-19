@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Journey Details | Portfolio</title>
+    <meta name="theme-color" content="#090C13">
+    <link rel="icon" href="logos/logo.jpg">
     <link rel="stylesheet" href="styles.css">
     <style>
         .details-container {
@@ -123,31 +125,31 @@
     </style>
 </head>
 <body>
-    <div class="circles-bg">
-        <span></span><span></span><span></span><span></span><span></span>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg" aria-hidden="true"></div>
 
-    <header id="header">
-      <nav class="navBar">
-        <div id="bar">
-            <div id="ln">
-                <img id="logo" src="logos/logo.jpg" alt="logo">
-                <h1 id="title">CLAYTON</h1>
+    <header class="site-header" id="header">
+        <nav class="nav container" aria-label="Main">
+            <a class="brand" href="index.html#home">
+                <img class="brand-logo" src="logos/logo.jpg" alt="">
+                <span class="brand-name">Clayton</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a class="nav-link" href="index.html#about">About</a>
+                <a class="nav-link" href="index.html#projects">Projects</a>
+                <a class="nav-link" href="index.html#services">Services</a>
+                <a class="nav-link" href="index.html#certificates">Certificates</a>
+                <a class="nav-link active" href="journey.html" aria-current="page">Journey Quiz</a>
+                <a class="nav-link" href="index.html#contacts">Contact</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="files/Clayton_CV_latest.pdf" target="_blank" rel="noopener">Download CV</a>
             </div>
-            <div id="navContainer">
-                <a class="navigation" href="index.html#home">Home</a>
-                <a class="navigation" href="index.html#about">About</a>
-                <a class="navigation" href="index.html#projects">Projects</a>
-                <a class="navigation" href="index.html#services">Services</a>
-                <a class="navigation" href="index.html#certificates">Certificates</a>
-                <a class="navigation active" href="journey.html">Journey Quiz</a>
-                <a class="navigation" href="index.html#contacts">Contact</a>
-            </div>
-        </div>
-      </nav>
+        </nav>
     </header>
     
-    <main>
+    <main id="main">
         <div class="details-container">
             <div class="details-card">
                 <div class="details-img-container">
@@ -181,14 +183,14 @@
                     desc: 'Mokebe Senior Secondary School (Grades 10–12). Maintained an exemplary academic record, mastering complex mathematics and physical sciences. Cultivated the elite analytical mindset required for higher education.'
                 },
                 'uni': {
-                    title: 'University – Elite Tech Degree',
+                    title: 'University Graduate',
                     images: ['images/uni2.JPEG', 'images/uni1.JPEG'],
-                    desc: 'Wits University – BSc Computer Science. Currently pursuing an elite degree in computer science. Consistently pushing boundaries in artificial intelligence, advanced algorithms, and full-stack software development at one of the continent\'s top institutions.'
+                    desc: 'Wits University – BSc Computer Science and Computational Applications (2024–2026). Graduated after three years of pushing boundaries in artificial intelligence, advanced algorithms, and full-stack software development at one of the continent\'s top institutions.'
                 },
                 'work': {
                     title: 'Professional Career',
                     images: [],
-                    desc: 'Upcoming Opportunity. Actively seeking dynamic roles to leverage my software engineering frameworks, machine learning expertise, and relentless problem-solving skills in a high-impact professional environment.'
+                    desc: 'My professional journey has begun as a Software Quality Assurance Intern at Wits ICT, helping make sure the software that supports the university is reliable, while I keep growing my software engineering, machine learning, and problem-solving skills.'
                 }
             };
             
@@ -200,7 +202,7 @@
                 document.getElementById('stage-desc').innerText = data.desc;
                 
                 if (stage === 'work') {
-                    imgContainer.innerHTML = '<div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--accent-1), var(--accent-3)); min-height: 350px; border-radius: 20px;"><h2 style="color: white; text-align: center; font-family: Outfit; font-size: 32px; padding: 20px; line-height: 1.5;"><br><br>Hire Me! </h2></div>';
+                    imgContainer.innerHTML = '<div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--accent-1), var(--accent-3)); min-height: 350px; border-radius: 20px;"><h2 style="color: white; text-align: center; font-family: Outfit; font-size: 32px; padding: 20px; line-height: 1.5;">Software QA Intern<br>@ Wits ICT</h2></div>';
                 } else if (data.images && data.images.length > 0) {
                     let imagesHTML = '';
                     data.images.forEach(img => {
@@ -216,5 +218,6 @@
             }
         });
     </script>
+    <script src="index.js"></script>
 </body>
 </html>

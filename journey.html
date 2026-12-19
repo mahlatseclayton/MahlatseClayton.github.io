@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Journey Quiz | Portfolio</title>
+    <meta name="theme-color" content="#090C13">
+    <link rel="icon" href="logos/logo.jpg">
     <link rel="stylesheet" href="styles.css">
     <style>
         .journey-container {
@@ -231,30 +233,31 @@
     </style>
 </head>
 <body>
-    <div class="circles-bg">
-        <span></span><span></span><span></span><span></span><span></span>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg" aria-hidden="true"></div>
 
-    <header id="header">
-      <nav class="navBar">
-        <div id="bar">
-            <div id="ln">
-                <img id="logo" src="logos/logo.jpg" alt="logo">
-                <h1 id="title">CLAYTON</h1>
+    <header class="site-header" id="header">
+        <nav class="nav container" aria-label="Main">
+            <a class="brand" href="index.html#home">
+                <img class="brand-logo" src="logos/logo.jpg" alt="">
+                <span class="brand-name">Clayton</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a class="nav-link" href="index.html#about">About</a>
+                <a class="nav-link" href="index.html#projects">Projects</a>
+                <a class="nav-link" href="index.html#services">Services</a>
+                <a class="nav-link" href="index.html#certificates">Certificates</a>
+                <a class="nav-link active" href="journey.html" aria-current="page">Journey Quiz</a>
+                <a class="nav-link" href="index.html#contacts">Contact</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="files/Clayton_CV_latest.pdf" target="_blank" rel="noopener">Download CV</a>
             </div>
-            <div id="navContainer">
-                <a class="navigation" href="index.html#home">Home</a>
-                <a class="navigation" href="index.html#about">About</a>
-                <a class="navigation" href="index.html#projects">Projects</a>
-                <a class="navigation" href="index.html#services">Services</a>
-                <a class="navigation active" href="journey.html">Journey Quiz</a>
-                <a class="navigation" href="index.html#contacts">Contact</a>
-            </div>
-        </div>
-      </nav>
+        </nav>
     </header>
     
-    <main>
+    <main id="main" class="page">
         <section id="gamification" style="padding-top: 150px; min-height: 80vh;">
             <h1 class="subt"><span class="s">J</span>ourney Quiz</h1>
             <p style="text-align: center; margin-bottom: 20px; color: var(--text-muted); font-size: 16px;">
@@ -307,7 +310,7 @@
                             <img src="images/uni2.JPEG" onerror="this.src='logos/student-icon.png'" alt="University">
                             <div class="card-content">
                                 <h3>University</h3>
-                                <p>Wits University – BSc Computer Science. Currently pursuing an elite tech degree. Consistently pushing boundaries in artificial intelligence, algorithms, and software development at one of the continent's top institutions.</p>
+                                <p>Wits University – BSc Computer Science and Computational Applications (2024–2026). Graduated after three years of pushing boundaries in artificial intelligence, algorithms, and software development at one of the continent's top institutions.</p>
                             </div>
                         </div>
                     </div>
@@ -322,11 +325,11 @@
                         </div>
                         <div class="flip-card-back">
                             <div style="width: 100%; height: 180px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--accent-1), var(--accent-3)); border-bottom: 2px solid var(--accent-1);">
-                                <h3 style="color: white; margin: 0; text-transform: uppercase; letter-spacing: 2px; font-size: 16px; text-align: center;">Hire Me !</h3>
+                                <h3 style="color: white; margin: 0; text-transform: uppercase; letter-spacing: 2px; font-size: 16px; text-align: center;">Software QA Intern</h3>
                             </div>
                             <div class="card-content">
                                 <h3>Professional Career</h3>
-                                <p>Upcoming Opportunity. Actively seeking dynamic roles to leverage my software engineering frameworks, machine learning expertise, and relentless problem-solving skills in a high-impact professional environment.</p>
+                                <p>My professional journey has begun as a Software Quality Assurance Intern at Wits ICT, helping make sure university software is reliable while I keep growing in software engineering and AI/ML.</p>
                             </div>
                         </div>
                     </div>
@@ -532,5 +535,6 @@
             }
         });
     </script>
+    <script src="index.js"></script>
 </body>
 </html>

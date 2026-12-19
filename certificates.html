@@ -3,96 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Certificates | Portfolio</title>
+    <title>Certificates | Mahlatse Clayton Maredi</title>
+    <meta name="description" content="Certificates, leadership roles and technical achievements of Mahlatse Clayton Maredi.">
+    <meta name="theme-color" content="#090C13">
+    <link rel="icon" href="logos/logo.jpg">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="styles.css">
-    <style>
-        .certBox {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .certBox img[src*="student-icon"] {
-            filter: invert(0.8) sepia(1) hue-rotate(180deg) saturate(3) opacity(0.8);
-            width: 80px;
-            object-fit: contain;
-            border: none;
-            box-shadow: none;
-        }
-    </style>
 </head>
 <body>
-    <div class="circles-bg">
-        <!-- Reusing standard background spanning elements -->
-        <span></span><span></span><span></span><span></span><span></span>
-        <span></span><span></span><span></span><span></span><span></span>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="bg" aria-hidden="true"></div>
 
-    <header id="header">
-      <nav class="navBar">
-        <div id="bar">
-            <div id="ln">
-                <img id="logo" src="logos/logo.jpg" alt="logo">
-                <h1 id="title">CLAYTON</h1>
+    <header class="site-header" id="header">
+        <nav class="nav container" aria-label="Main">
+            <a class="brand" href="index.html#home">
+                <img class="brand-logo" src="logos/logo.jpg" alt="">
+                <span class="brand-name">Clayton</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a class="nav-link" href="index.html#about">About</a>
+                <a class="nav-link" href="index.html#projects">Projects</a>
+                <a class="nav-link" href="index.html#services">Services</a>
+                <a class="nav-link active" href="certificates.html" aria-current="page">Certificates</a>
+                <a class="nav-link" href="journey.html">Journey Quiz</a>
+                <a class="nav-link" href="index.html#contacts">Contact</a>
+                <a class="btn btn-primary btn-sm nav-cta" href="files/Clayton_CV_latest.pdf" target="_blank" rel="noopener">Download CV</a>
             </div>
-            <div id="navContainer">
-                <a class="navigation" href="index.html#home">Home</a>
-                <a class="navigation" href="index.html#about">About</a>
-                <a class="navigation" href="index.html#projects">Projects</a>
-                <a class="navigation" href="index.html#services">Services</a>
-                <a class="navigation active" href="certificates.html">Certificates</a>
-                <a class="navigation" href="journey.html">Journey Quiz</a>
-                <a class="navigation" href="index.html#contacts">Contact</a>
-            </div>
-        </div>
-      </nav>
+        </nav>
     </header>
-    
-    <main>
-        <section id="certificates" style="padding-top: 150px; min-height: 80vh;">
-            <h1 class="subt"><span class="s">C</span>ertificates</h1>
-            <p style="text-align: center; margin-bottom: 50px; color: var(--text-muted); font-size: 16px;">
-                A collection of my recent certifications, leadership roles, and technical achievements.
-            </p>
-            <div class="certGrid">
-                <div class="serviceBox certBox">
-                    <img src="certificates/fba.png" alt="FBA Top Learner" class="certImg" onerror="this.src='logos/student-icon.png'">
-                    <h1 class="serviceTitle">FBA Top Learner Excellence Award</h1>
-                    <p class="sp">Awarded the title of Top Learner within the FBA Society—an esteemed recognition of outstanding academic performance, rigorous scientific inquiry, and sustained dedication to excellence in STEM disciplines.</p>
-                </div>
-                
-                <div class="serviceBox certBox">
-                    <img src="certificates/mentor.png" alt="Wits STPU Mentorship" class="certImg" onerror="this.src='logos/student-icon.png'">
-                    <h1 class="serviceTitle">Wits STPU Academic Mentorship</h1>
-                    <p class="sp">Served as a dedicated academic mentor in 2025. Successfully facilitated the transition and integration of first-year students into the university environment, providing critical mentorship and strategic guidance to foster academic success.</p>
+
+    <main id="main">
+        <section class="section" id="certificates" style="padding-top: calc(var(--header-h) + 64px);">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Certificates</span>
+                    <h1 class="section-title">Certificates &amp; <span class="grad">recognition</span></h1>
+                    <p class="section-lead">Certifications, leadership roles and technical achievements. Click a certificate to view it in full.</p>
                 </div>
 
-                <div class="serviceBox certBox">
-                    <img src="certificates/matlab.jpg" alt="MATLAB Certification" class="certImg" onerror="this.src='logos/student-icon.png'">
-                    <h1 class="serviceTitle">MATLAB Programming Professional</h1>
-                    <p class="sp">Achieved comprehensive certification in MATLAB programming. Demonstrated proficiency in computational mathematics, algorithm development, advanced data visualization, and engineering problem-solving.</p>
-                </div>
+                <div class="cert-grid">
+                    <article class="card cert reveal">
+                        <button class="cert-media" type="button" data-lightbox="certificates/fye_mentor_2026.png" data-caption="FYE Mentor · Certificate of Appreciation (2026)">
+                            <span class="cert-new">New</span>
+                            <img src="certificates/fye_mentor_2026.png" alt="2026 FYE Mentor Certificate of Appreciation from the Wits Student Transitions and Persistence Unit" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">Wits STPU · October 2026</span>
+                            <h3>FYE Mentor · Certificate of Appreciation</h3>
+                            <p>Awarded by the Wits Student Transitions and Persistence Unit in recognition of dedication, commitment and invaluable contribution as a mentor, supporting and guiding students throughout their first-year journey.</p>
+                        </div>
+                    </article>
 
-                <div class="serviceBox certBox">
-                    <img src="certificates/amld_volunteer.jpg" alt="AMLD Africa Volunteer" class="certImg" onerror="this.src='logos/student-icon.png'">
-                    <h1 class="serviceTitle">AMLD Africa Event Coordinator</h1>
-                    <p class="sp">Key contributor to the organization and execution of the globally recognized AMLD Africa conference. Coordinated event logistics, managed attendee interactions, and ensured the seamless delivery of high-impact AI/ML sessions.</p>
-                </div>
+                    <article class="card cert reveal" style="--d:.05s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/mentor.png" data-caption="Wits STPU Academic Mentorship (2025)">
+                            <img src="certificates/mentor.png" alt="Wits STPU Academic Mentorship certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">Wits STPU · 2025</span>
+                            <h3>Wits STPU Academic Mentorship</h3>
+                            <p>Served as a dedicated academic mentor in 2025, helping first-year students transition into university life with mentorship and strategic guidance to foster academic success.</p>
+                        </div>
+                    </article>
 
-                <div class="serviceBox certBox">
-                    <img src="certificates/amld_atendee.jpg" alt="AMLD Africa Attendee" class="certImg" onerror="this.src='logos/student-icon.png'">
-                    <h1 class="serviceTitle">AMLD Africa Technical Participant</h1>
-                    <p class="sp">Active participant at the prestigious AMLD Africa conference. Engaged deeply with cutting-edge advancements in Artificial Intelligence and Machine Learning, absorbing transformative technological frameworks from industry leaders.</p>
+                    <article class="card cert reveal" style="--d:.1s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/fba.png" data-caption="FBA Top Learner Excellence Award (2025)">
+                            <img src="certificates/fba.png" alt="FBA Top Learner Excellence Award certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">Faculty of Best Advisory · May 2025</span>
+                            <h3>FBA Top Learner Excellence Award</h3>
+                            <p>Honoured by the Faculty of Best Advisory (FBA) as the Best Student in the Faculty of Science, in recognition of exceptional academic performance and unwavering dedication.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal">
+                        <button class="cert-media" type="button" data-lightbox="certificates/matlab.jpg" data-caption="MathWorks MATLAB Onramp · Course Completion">
+                            <img src="certificates/matlab.jpg" alt="MATLAB certification" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">MathWorks · MATLAB Onramp</span>
+                            <h3>MATLAB Programming Professional</h3>
+                            <p>Certified in MATLAB programming, with proficiency in computational mathematics, algorithm development, data visualisation and engineering problem-solving.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal" style="--d:.05s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/amld_volunteer.jpg" data-caption="AMLD Africa · Student Volunteer Certificate">
+                            <img src="certificates/amld_volunteer.jpg" alt="AMLD Africa volunteer certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">AMLD Africa · 4th edition</span>
+                            <h3>AMLD Africa Event Coordinator</h3>
+                            <p>Helped organise and run the AMLD Africa conference: coordinating event logistics, managing attendee interactions and supporting the smooth delivery of AI/ML sessions.</p>
+                        </div>
+                    </article>
+
+                    <article class="card cert reveal" style="--d:.1s">
+                        <button class="cert-media" type="button" data-lightbox="certificates/amld_atendee.jpg" data-caption="AMLD Africa · Certificate of Attendance">
+                            <img src="certificates/amld_atendee.jpg" alt="AMLD Africa participant certificate" loading="lazy">
+                        </button>
+                        <div class="cert-body">
+                            <span class="cert-meta">AMLD Africa · 4th edition</span>
+                            <h3>AMLD Africa Technical Participant</h3>
+                            <p>Took part in the AMLD Africa conference, engaging with the latest advances in Artificial Intelligence and Machine Learning presented by industry and research leaders.</p>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </section>
-        
-        <section id="contacts" style="min-height: auto; padding: 20px 0;">
-            <footer>
-                <div id="footerC">
-                    <small id="ftitle">&copy; 2026 Mahlatse Maredi all copyrights reserved.</small>
-                </div>
-            </footer>
         </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <small>&copy; <span id="year">2026</span> Mahlatse Maredi. All rights reserved.</small>
+            <a href="index.html#home">Back to home</a>
+        </div>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Certificate preview">
+        <img src="" alt="">
+        <div class="lightbox-bar">
+            <span class="lightbox-caption"></span>
+            <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+        </div>
+    </dialog>
+
+    <script src="index.js"></script>
 </body>
 </html>

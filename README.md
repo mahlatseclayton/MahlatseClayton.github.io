@@ -1,6 +1,6 @@
 # 🌐 Portfolio Website
 
-This is my personal portfolio website showcasing my skills, projects, and services as a Computer Science student and aspiring software developer.
+This is my personal portfolio website showcasing my skills, projects, services and certificates as a BSc Computer Science and Computational Applications graduate (Wits University, 2026) and Software Quality Assurance Intern at Wits ICT.
 
 The website is hosted using **GitHub Pages**.
 
@@ -23,7 +23,9 @@ The website is hosted using **GitHub Pages**.
 2. **About** – Background, education, and skills
 3. **Projects** – Portfolio of completed projects
 4. **Services** – Offered development services
-5. **Contact** – Contact form and information
+5. **Certificates** – Certifications, awards and recognition (click to enlarge)
+6. **Journey Quiz** – Interactive guess-the-stage timeline
+7. **Contact** – Contact form and information
 
 ## 🌍 Live Website
 The portfolio is live and accessible via GitHub Pages:
